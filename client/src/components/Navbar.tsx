@@ -43,7 +43,7 @@ export function Navbar() {
     <header className={`site-header ${scrolled ? "site-header-scrolled" : ""}`}>
       <nav className="site-nav" aria-label="Primary navigation">
         <a href="/#top" className="brand-lockup" aria-label="Davis Maina, return home">
-          <img className="brand-logo-full" src="/logo.png" alt="Davis Maina" />
+          <img className="brand-logo-full" src="/logo.jpg" alt="Davis Maina" />
         </a>
         <div className="desktop-nav">
           {navItems.map((item) => <a key={item.label} href={item.href}>{item.label}</a>)}
