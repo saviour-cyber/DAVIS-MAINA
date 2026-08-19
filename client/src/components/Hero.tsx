@@ -30,7 +30,7 @@ export function Hero() {
         </motion.div>
       </div>
       <motion.div initial={{ opacity: 0, scale: reduceMotion ? 1 : 0.97 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: reduceMotion ? 0 : 0.24, duration: reduceMotion ? 0 : 0.8, ease: [0.23, 1, 0.32, 1] }} className="hero-system" aria-label="Abstract visualisation of connected web, API, database, cloud, payments, and AI systems">
-        <img src="/manus-storage/daviz-hero-system_ad980d1d.png" alt="Abstract digital systems map" fetchPriority="high" />
+        <img src="/hero-system.png" alt="Abstract digital systems map" fetchPriority="high" />
         <div className="hero-system-caption"><span className="system-pulse" /> Product systems, connected</div>
         <div className="hero-system-location"><MapPin size={15} aria-hidden="true" /> Nyeri, Kenya</div>
       </motion.div>

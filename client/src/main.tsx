@@ -6,7 +6,7 @@ import "./index.css";
 const favicon = document.createElement("link");
 favicon.rel = "icon";
 favicon.type = "image/png";
-favicon.href = "/manus-storage/davis-maina-logo_74205c94.png";
+favicon.href = "/logo.png";
 document.head.appendChild(favicon);
 
 const canonical = document.createElement("link");

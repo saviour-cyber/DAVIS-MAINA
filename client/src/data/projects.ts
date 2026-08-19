@@ -35,8 +35,8 @@ export const projects: Project[] = [
     description:
       "A complete platform direction for managing ISP customers, billing, network access, and supporting infrastructure without fragmenting the operator’s day-to-day view.",
     technologies: ["SaaS", "Networking", "Billing", "RADIUS", "MikroTik"],
-    image: "/manus-storage/project-isp-billing_ceda6262.png",
-    gallery: ["/manus-storage/project-isp-billing_ceda6262.png"],
+    image: "/project-isp-billing.png",
+    gallery: ["/project-isp-billing.png"],
     problem:
       "ISP operations commonly require staff to move between customer records, payment status, access configuration, and network observations. The product direction focuses on reducing that operational fragmentation.",
     approach:
@@ -65,8 +65,8 @@ export const projects: Project[] = [
     description:
       "A product direction for property managers who need a calmer way to understand their portfolio and coordinate the workflows that keep it running.",
     technologies: ["SaaS", "Workflows", "Data Modeling", "UI/UX", "Automation"],
-    image: "/manus-storage/project-property-management_427285d4.png",
-    gallery: ["/manus-storage/project-property-management_427285d4.png"],
+    image: "/project-property-management.png",
+    gallery: ["/project-property-management.png"],
     problem:
       "Portfolio information, rent collection, unit availability, and maintenance follow-up can become disconnected across spreadsheets and conversations. The problem is making the operating picture trustworthy and usable.",
     approach:
@@ -95,8 +95,8 @@ export const projects: Project[] = [
     description:
       "A modern POS platform concept for businesses that need a dependable sales workflow without losing sight of inventory, order state, and back-office operations.",
     technologies: ["PWA", "Business Systems", "Inventory", "APIs", "UI/UX"],
-    image: "/manus-storage/project-pos-platform_91b92a05.png",
-    gallery: ["/manus-storage/project-pos-platform_91b92a05.png"],
+    image: "/project-pos-platform.png",
+    gallery: ["/project-pos-platform.png"],
     problem:
       "A sales interface has to be fast at the counter but still connect to the quieter systems behind it: stock, receipts, orders, and management context.",
     approach:

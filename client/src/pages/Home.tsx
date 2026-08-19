@@ -43,7 +43,7 @@ export default function Home() {
         <SectionHeading index="03" title="About me" />
         <div className="about-layout">
           <Reveal className="about-portrait">
-            <div className="portrait-glow" aria-hidden="true" /><div className="portrait-grid" aria-hidden="true" /><img src="/manus-storage/davis-portrait-cutout_5ea9f412.png" alt="Portrait of Davis Maina" loading="lazy" />
+            <div className="portrait-glow" aria-hidden="true" /><div className="portrait-grid" aria-hidden="true" /><img src="/portrait.png" alt="Portrait of Davis Maina" loading="lazy" />
             <div className="portrait-label"><span className="system-pulse" /> Nyeri, Kenya</div>
           </Reveal>
           <Reveal className="about-content" delay={0.08}>
