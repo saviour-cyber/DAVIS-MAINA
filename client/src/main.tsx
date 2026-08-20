@@ -6,7 +6,7 @@ import "./index.css";
 const favicon = document.createElement("link");
 favicon.rel = "icon";
 favicon.type = "image/png";
-favicon.href = "/logo.jpg";
+favicon.href = "/logo.png";
 document.head.appendChild(favicon);
 
 const canonical = document.createElement("link");
